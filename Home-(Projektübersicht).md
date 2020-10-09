@@ -1,1 +1,7 @@
-Allgemeine Informationen über das Projekt bitte hier eintragen. Alle spezifischen Informationen für die Teilprojekte bitte in die entsprechenden Wikis eintragen. :)
+# Allgemeine Informationen 
+
+Projektaufteilung in folgende Teilprojekte:
+* Antenne (Maxi)
+* Filter (Lukas)
+* Verstärker (Nico/Hassen)
+* Auswertung (Alle)
