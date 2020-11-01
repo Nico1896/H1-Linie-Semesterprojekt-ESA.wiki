@@ -13,6 +13,7 @@ Als Entwurfs- und Simulationstool kommt die freie Software [QucsStudio](http://q
 
 ## Anforderungen
 Wie oben Beschrieben wird als Mittenfrequenz *fs* = 1420 MHz und als Bandbreite *B* = XXX MHz gewählt. Um Leistungsanpassungen zwischen den Komponenten der Signalkette zu garantieren, wird als Leitungsimpedanz *Z0* = 50 Ohm gewählt. Als physische Verbindungen kommen SMA Stecker un dBuchsen zum Einsatz. Als Platinenmaterial steht FR4 zur Verfügung, die Parameter sind in [3](Linkt zum Datenblatt) zu finden.
+Um bei der Messung möglichst genaue Ergebnisse zu erzielen, sollen die Filter als Butterworth-Filter mit einem konstantem Frequenzgang im Durchlassbereich realisiert werden.
 ***
 ## Diskreter Aufbau
 ### Grundlagen
